@@ -1,0 +1,27 @@
+ALGORITHM read_sentence
+VAR 
+   sentence : string
+   i : integer 
+   length: integer 
+BEGIN
+   sentence := (read "i love cookikes")
+   length := 0
+FOR i in range i=0 TO len("i love cookies"):
+    length= length+1
+END_FOR
+WRITE ("length") 
+VAR  
+   words : character
+FOR i := 1 TO Len(sentence) DO
+ IF sentence[i]= ' ' THEN 
+   words := words+1
+ END_IF 
+END_FOR
+WRITE ("words")
+FOR i := 1 TO Len(sentence) DO
+   IF sentence[i] IN ['a','e','i','o','u','A','E','I','O','U'] THEN
+    vowels := vowels + 1
+   END_IF
+END_FOR
+WRITE("vowels")
+END ALGORITHM 
